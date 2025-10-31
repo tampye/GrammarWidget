@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "FreeGrammar+",
+  "version": "1.0",
+  "description": "Free grammar correction using cutting-edge technology. Simply select text and corrected version will appear.",
+  "permissions": ["activeTab", "scripting", "tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "web_accessible_resources": [{
+    "resources": ["config.js"],
+    "matches": ["<all_urls>"]
+  }],
+  "icons": {
+    "16": "grammarpropluslogo.png",
+    "48": "grammarpropluslogo.png",
+    "128": "grammarpropluslogo.png"
+  },
+  "action": {
+    "default_title": "FreeGrammar+ - Click to change display mode",
+    "default_icon": {
+      "16": "grammarpropluslogo.png",
+      "48": "grammarpropluslogo.png",
+      "128": "grammarpropluslogo.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+} 
