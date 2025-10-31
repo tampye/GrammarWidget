@@ -18,23 +18,6 @@ A Chrome extension that provides free grammar correction using cutting-edge tech
 
 Click the extension icon to toggle between modes!
 
-## Installation
-
-1. Download or clone this repository
-2. Copy `config.example.js` to `config.js`
-3. Open `config.js` and add your OpenAI API key:
-   ```javascript
-   const CONFIG = {
-     OPENAI_API_KEY: 'your-actual-api-key-here'
-   };
-   ```
-4. Open Chrome and navigate to `chrome://extensions/`
-5. Enable "Developer mode" by toggling the switch in the top right corner
-6. Click "Load unpacked" and select the folder containing this extension
-7. The extension is now installed and ready to use
-
-**Note**: The `config.js` file is git-ignored and will not be committed to your repository.
-
 ## Usage
 
 1. Select any text on a webpage
